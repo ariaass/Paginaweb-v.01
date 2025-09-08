@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sanrio Shop Kawaii</title>
+  <link rel="stylesheet" href="Assets/css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1 id="titulo">✨ Model kit Sanrio ✨</h1>
+  </header>
+
+  <main>
+    <section class="catalogo">
+
+      <!-- Figura Hello Kitty  -->
+      <article class="producto">
+        <img src="Assets/imgs/hello_kitty.PNG" alt="Hello Kitty">
+        <h2>Hello Kitty</h2>
+        <p>Precio: $17.000</p>
+        <div class="contador">
+  <button class="btn-menos">-</button>
+  <span class="cantidad" data-precio="17000">0</span>
+  <button class="btn-mas">+</button>
+</div>
+
+      </article>
+
+      <!-- Figura Cinnamorroll -->
+      <article class="producto">
+        <img src="Assets/imgs/cinnamoroll.PNG" alt="Cinnamoroll">
+        <h2>Cinnamoroll</h2>
+        <p>Precio: $20.000</p>
+        <div class="contador">
+  <button class="btn-menos">-</button>
+  <span class="cantidad" data-precio="20000">0</span>
+  <button class="btn-mas">+</button>
+</div>
+
+      </article>
+
+      <!-- Figura Kuromi -->
+      <article class="producto">
+        <img src="Assets/imgs/kuromi.PNG" alt="Kuromi">
+        <h2>Kuromi</h2>
+        <p>Precio: $17.000</p>
+        <div class="contador">
+  <button class="btn-menos">-</button>
+  <span class="cantidad" data-precio="17000">0</span>
+  <button class="btn-mas">+</button>
+</div>
+
+      </article>
+
+      <!-- Figura My Melody -->
+      <article class="producto">
+        <img src="Assets/imgs/mymelody.PNG" alt="My Melody">
+        <h2>My Melody</h2>
+        <p>Precio: $18.000</p>
+        <div class="contador">
+  <button class="btn-menos">-</button>
+  <span class="cantidad" data-precio="18000">0</span>
+  <button class="btn-mas">+</button>
+</div>
+
+      </article>
+
+
+      <!-- Figura Blind Box -->
+<article class="producto blind-box">
+  <div class="caja-sorpresa">🎁 Blind Box</div>
+  <h2>Figura sorpresa</h2>
+  <p>Precio: $12.990</p>
+ <img src="Assets/imgs/Blindbox.PNG" alt="Blind Box" class="blind-box-img" />
+
+  <button class="btn-menos">-</button>
+  <span class="cantidad" data-precio="12990">0</span>
+  <button class="btn-mas">+</button>
+</div>
+
+</article>
+
+
+    </section>
+
+    <!-- Calcular total  -->
+
+    <section class="resumen">
+      <button onclick="calcularTotal()">Calcular Total 🛒</button>
+      <p id="total">Total: $0</p>
+    </section>
+
+   <!-- Seccion de Reseñas -->
+   <section class="reseñas">
+  <h2>📦 Reseñas de Compras Reales</h2>
+
+  <article class="reseña">
+    <img src="Assets/imgs/reseña1.PNG" alt="Reseña My Melody" class="img-reseña mymelody">
+    <div class="texto-reseña">
+      <p>"¡Así me llegó la figura de My Melody! Está preciosa y venía bien embalada 💖"</p>
+      <span>– Carolina, Valparaíso</span>
+    </div>
+  </article>
+
+  <article class="reseña">
+    <img src="Assets/imgs/reseña2.PNG" alt="Reseña Blind Box" class="img-reseña blind-box">
+    <div class="texto-reseña">
+      <p>"Me arriesgué con la Blind Box y me tocó Cinnamoroll 😍. ¡Amo esta sorpresa!"</p>
+      <span>– Jorge, Santiago</span>
+    </div>
+  </article>
+
+  <article class="reseña">
+    <img src="Assets/imgs/reseña3.PNG" alt="Reseña Kuromi" class="img-reseña Kuromi">
+    <div class="texto-reseña">
+      <p>"Pedí Kuromi y llegó super rápido aunque pense que seria mas grande , igual la amo ✨"</p>
+      <span>– Sofía, Concepción</span>
+    </div>
+  </article>
+</section>
+
+
+  </main>
+
+  <footer>
+    <p>🌸 Tienda hecha con amor por una fan de Sanrio 🌸</p>
+  </footer>
+
+  <script src="Assets/Script/script.js"></script>
+</body>
+</html>
